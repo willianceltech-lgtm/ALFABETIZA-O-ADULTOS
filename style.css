@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 50%;
+    height: 100vh;
+    overflow: hidden;
+    background-position: center;
+    background-size: cover;
+    background-image: url('imagem/imagem\ branca.jpg');
+
+}
+h1 {
+    font-size: 40px;
+    text-align: center;
+    color: #35352f;
+}
+mapa-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* SVG do mapa */ 
+mapa {
+    width: 90%;
+    height: 90%;
+    max-width: 1000px;
+    max-height: 100%;
+}
+
+svg path {
+    stroke: #334155;
+    stroke-width: 1;
+    cursor: pointer;
+    transition: fill 0.3s ease;
+}
+
+
+svg text {
+    pointer-events: none;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    font-weight: bold;
+    fill: #0d0101;
+    text-anchor: middle;
+}
+
+
+/* Hover nos estados */
+svg path:hover {
+    fill: #db2f68;
+    filter: drop-shadow(1px 1px 4px #0c0c0c);
+    animation: brilho 1.2s ease-in-out;
+}
+
+@keyframes pulsar {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+/* Estado ativo (quando o som está tocando) */
+svg path.ativo {
+    fill: #f59e0b;
+    filter: drop-shadow(2px 2px 4px #000);
+    animation: brilho 0.6s ease-in-out;
+}
+
+.video-link {
+  font-size: 130px;        
+  font-weight: bold;      
+  color: black;          
+  display: flex;        
+  align-items: center;     
+  justify-content: center;
+  height: 200px; 
+}
+
+
+.botao-mapa {
+  position: fixed;
+  bottom: 30px;
+  top: 20%;
+  left: 86%;
+  transform: translateX(-50%);
+  background-color: #2ed328;
+  color: white;
+  padding: 70px 80px;
+  border-radius: 50px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+.botao-fixo:hover {
+  transition: background-color 0.3s ease;
+}
+button:hover {
+  background-color: rgb(93, 170, 174);
+}
+@media (max-width: 600px) {
+  .botao-fixo {
+    font-size: 1em;
+    padding: 8px 15px;
+  }
+}
+
+
+.botao-videos {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #2ed328;
+  color: white;
+  padding: 40px 80px;
+  border-radius: 10px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+.botao-fixo:hover {
+  background-color: #753cf0;
+}
+@media (max-width: 600px) {
+  .botao-fixo {
+    font-size: 1em;
+    padding: 8px 15px;
+  }
+}                 
+
+
+.botao-voltar {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #2845d3;
+    color: white;
+    padding: 40px 80px;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(0 2em 1em -0.7em);
+    z-index: 1000;
+}
+
+.faixa-topo {
+  background-color: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.faixa-topo h1 {
+  margin: 0;
+  font-size: 40px;
+  color: #333;
+  font-family: Verdana, sans-serif;
+}
+
+
+.botao-fixo:hover {
+  background-color: #5614e7;
+}
+@media (max-width: 600px) {
+  .botao-fixo {
+    font-size: 1em;
+    padding: 8px 15px;
+  }
+}
+
+.botao-voltar:hover {
+     background-color: #3c78f0;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.8em;
+        padding: 10px;
+    }
+
+    #mapa {
+        max-width: 100%;
+        height: auto;
+    }
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Vídeos de Alfabetização</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #1a1818;
+      padding: 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 50px;
+    }
+
+    .video-link {
+      background-color: #ebf151;
+      padding: 50px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.2s;
+      
+    }
+
+    .video-link:hover {
+      transform: scale(1.03);
+    }
+
+    a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <audio autoplay hidden>
+  <source src="Audio/audio-videos.mp3" type="audio/mp3">
+</audio>
+
+
+  <h1>VIDEOS DE ALFABETIZAÇÃO</h1>
+  <div class="grid">
+    <div class="video-link"><a href="https://www.youtube.com/watch?v=N8ht0xW01qU&list=PL4U6z74-Hp2_sxIIBcNeJRX7zwN7jivk_" target="_blank">1</a></div>
+    <div class="video-link"><a href="https://www.youtube.com/watch?v=Lj0lVwI-ETU&list=PL4U6z74-Hp2_sxIIBcNeJRX7zwN7jivk_&index=2" target="_blank">2</a></div>
+    <div class="video-link"><a href="https://www.youtube.com/watch?v=szna-Hq_hOU&list=PL4U6z74-Hp2_sxIIBcNeJRX7zwN7jivk_&index=3" target="_blank">3</a></div>
+    <div class="video-link"><a href="https://www.youtube.com/watch?v=SrVV2PSSW-g&list=PL4U6z74-Hp2_sxIIBcNeJRX7zwN7jivk_&index=4" target="_blank">4</a></div>
+    <div class="video-link"><a href="https://www.youtube.com/watch?v=IE-EVEQ89HA&list=PL4U6z74-Hp2_sxIIBcNeJRX7zwN7jivk_&index=5" target="_blank">5</a></div>
+    <div class="video-link"><a href="https://www.youtube.com/watch?v=LZM-CXZghgQ&list=PL4U6z74-Hp2_sxIIBcNeJRX7zwN7jivk_&index=6" target="_blank">6</a></div>
+    <div class="video-link"><a href="https://www.youtube.com/watch?v=DmiR6YbH5oU&list=PL4U6z74-Hp2_sxIIBcNeJRX7zwN7jivk_&index=7" target="_blank">7</a></div>
+    <div class="video-link"><a href="https://www.youtube.com/watch?v=cGuIiM3btyk&list=PL4U6z74-Hp2_sxIIBcNeJRX7zwN7jivk_&index=8" target="_blank">8</a></div>
+    <div class="video-link"><a href="https://www.youtube.com/watch?v=YsYRjrm8i2E&list=PL4U6z74-Hp2_sxIIBcNeJRX7zwN7jivk_&index=9" target="_blank">9</a></div>
+  </div>
+  <div>
+  <button class="botao-voltar" style="left: 10%;" onclick="location.href='mapa.html'"></button>
+  </div>
+</body>
+</html>
